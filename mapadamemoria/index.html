@@ -268,7 +268,10 @@ footer b{font:600 22px 'Cormorant Garamond',Georgia,serif;color:var(--ink);margi
 </style>
 <!-- MEDIÇÃO: quando o Fred criar a conta grátis no GoatCounter, a linha abaixo entra aqui, com o código dele no lugar de SEU-CODIGO:
 <script data-goatcounter="https://SEU-CODIGO.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script> -->
-<style>nav b{color:var(--accent);font-weight:700}nav b{font-size:15px;font-weight:700;color:var(--accent)}nav b small{font:inherit;margin-left:.3em}</style>
+<style>nav b{color:var(--accent);font-weight:700}nav b{font-size:15px;font-weight:700;color:var(--accent)}nav b small{font:inherit;margin-left:.3em}
+/* topo numa linha só */
+@media(min-width:820px) and (max-width:1240px){nav .wrap{gap:clamp(10px,2.7vw - 13.4px,20px);padding:0 clamp(16px,20vw - 156px,40px)}nav a{font-size:12px;letter-spacing:0}nav a.na{padding:8px 10px}nav .rs{gap:0}nav .rs a{width:clamp(30px,5vw - 19px,44px)}nav .rs img{width:82%;height:auto}nav .logo.nl{width:110px}}
+@media(min-width:901px){nav .wrap{flex-wrap:nowrap}nav .wrap>:not(.nl){flex:none}}</style>
 </head>
 <body>
 <nav aria-label="Seções"><div class="wrap"><a class="logo nl" href="https://fredaguiares.substack.com" aria-label="ReMemorando"><img class="lc" src="imagens/logo-rememorando.png" width="900" height="269" alt="ReMemorando"><img class="le" src="imagens/logo-rememorando-claro.png" width="900" height="269" alt="ReMemorando"></a><b>Mapa da Memória<small>por Fred Aguiares</small></b><a href="#mapa">O mapa</a><a href="#memorias">As memórias</a><a href="#edicoes">As edições</a><a href="perguntas.html">Perguntas</a><a href="sobre.html">Sobre</a><!-- RESERVADO: aparecem quando o Fred quiser (tirar o hidden) --><a href="palestras.html" hidden>Palestras</a><a href="videos.html" hidden>Vídeos</a><a href="loja.html" hidden>Loja</a><!-- LOJA 2027 · espaço 1: link "Loja" no menu, antes de Assinar --><a class="na" data-cta="menu" href="https://fredaguiares.substack.com/subscribe">Assinar grátis</a><span class="rs"><a href="https://www.instagram.com/fredaguiares/" aria-label="Instagram @fredaguiares" title="Instagram @fredaguiares"><img src="imagens/icones/rede-instagram.png?v=3" alt="" width="36" height="36"></a><a href="https://fredaguiares.substack.com" aria-label="ReMemorando no Substack" title="ReMemorando no Substack"><img src="imagens/icones/rede-substack.png?v=3" alt="" width="36" height="36"></a><a href="https://www.youtube.com/@FredAguiaresReMemorando" aria-label="ReMemorando no YouTube" title="ReMemorando no YouTube"><img src="imagens/icones/rede-youtube.png?v=3" alt="" width="36" height="36"></a><a href="https://www.linkedin.com/in/fred-aguiares-940b5456/" aria-label="Fred Aguiares no LinkedIn" title="Fred Aguiares no LinkedIn"><img src="imagens/icones/rede-linkedin.png?v=3" alt="" width="36" height="36"></a></span></div></nav>
@@ -346,6 +349,9 @@ footer b{font:600 22px 'Cormorant Garamond',Georgia,serif;color:var(--ink);margi
  <h2>Uma memória que vale a pena por edição</h2>
  <p class="intro" style="margin:0 auto">Se o mapa te fez lembrar de alguém, de um cheiro ou de um lugar, a ReMemorando é onde a conversa continua.</p>
  <div class="cta"><a class="ca1" data-cta="fim" href="https://fredaguiares.substack.com/subscribe">Assinar grátis</a><a class="ca2" data-cta="fim" href="https://fredaguiares.substack.com/p/comece-aqui">Começar pelo Comece aqui</a><button class="ca2" type="button" id="envabre">Contar uma memória ou sugerir</button></div>
+ <!-- Assinatura do Substack dentro do Mapa (grátis). Só carrega no site no ar; na prévia fica escondida. -->
+ <div id="assinaqui" hidden style="margin:28px auto 0;max-width:520px"></div>
+ <script>{const h=location.hostname,d=document.getElementById('assinaqui');if(/(^|\.)fredaguiares\.com\.br$/.test(h)||h==='fredaguiares.github.io'){d.innerHTML='<iframe src="https://fredaguiares.substack.com/embed" title="Assinar a ReMemorando com o seu e-mail" loading="lazy" width="100%" height="480" style="border:1px solid var(--gold);display:block;background:#0A3622"></iframe>';d.hidden=false;}}</script>
  <div class="slot" data-slot="inicio-fim" hidden></div>
 </div></section>
 <noscript><section class="sec" id="texto"><div class="wrap">
