@@ -4,7 +4,9 @@ Site de Fred Aguiares e do Mapa da Memória.
 
 | Pasta ou arquivo | O que é |
 |---|---|
+| `index.html`, `estilo.css`, `config.js` | A página inicial, com Fred, o Mapa e a ReMemorando |
 | `mapadamemoria/` | O site do Mapa da Memória |
+| `mapa/` | Atalho que leva ao Mapa (usado em QR impresso). Não apagar |
 | `mapadamemoria/memorias/` | Uma página para cada memória |
 | `mapadamemoria/site.js` | Banners (hoje vazio) |
 | `mapadamemoria/loja.js` | Produtos (hoje vazio, nada à venda) |
