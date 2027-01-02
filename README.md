@@ -6,6 +6,7 @@ Site de Fred Aguiares e do Mapa da Memória.
 |---|---|
 | `index.html`, `estilo.css`, `config.js` | A página inicial, com Fred, o Mapa e a ReMemorando |
 | `mapadamemoria/` | O site do Mapa da Memória |
+| `q/` | Endereços curtos de cada peça impressa ou gift (medem a origem). Não apagar |
 | `mapa/` | Atalho que leva ao Mapa (usado em QR impresso). Não apagar |
 | `mapadamemoria/memorias/` | Uma página para cada memória |
 | `mapadamemoria/site.js` | Banners (hoje vazio) |
